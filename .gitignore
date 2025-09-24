@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.ipynb_checkpoints/
+
+# Data and model artifacts
+*.pth
+*.onnx
+*.pkl
+*.json
+*.png
+learning_curves.png
+best_model.pth
+plant_disease_model.onnx
+inference_transform.pkl
+label_encoder.pkl
+class_names.json
+model_config.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets
+PlantVillage/
